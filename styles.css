@@ -1080,6 +1080,122 @@ p, h1, h2, h3 { overflow-wrap: break-word; }
   .call-interface, .doc-interface { width: 84%; }
 }
 
+/* ---------- Mobile fit safeguards ---------- */
+main, main > section, .shell, .page-hero-copy, .page-hero-aside, .section-header, .case-study, .case-copy, .experience, .skill-domain, .career-story-grid, .career-chapter, .tech-card { min-width: 0; }
+main h1, main h2, main h3, main p { max-width: 100%; overflow-wrap: break-word; }
+
+@media (max-width: 700px) {
+  html, body { width: 100%; max-width: 100%; overflow-x: clip; }
+  .cursor-glow { display: none; }
+  .scroll-progress { right: auto; width: 100vw; max-width: 100vw; }
+  .site-header { right: 0; left: 0; width: auto; max-width: 100vw; }
+  .site-header::before { right: 0; left: 0; }
+  .mobile-menu { right: 14px; left: 14px; width: auto; max-width: calc(100vw - 28px); min-width: 0; }
+  .mobile-menu a { width: 100%; min-width: 0; }
+  .shell { width: calc(100% - 28px); max-width: 100%; }
+  .site-header { width: 100%; max-width: 100%; }
+  .page-hero { display: block; min-height: auto; padding-top: 125px; padding-bottom: 72px; }
+  .page-hero h1, .hero-copy h1 { width: 100%; font-size: clamp(36px,10.5vw,45px); line-height: 1.02; letter-spacing: -.058em; }
+  .page-hero-aside, .skills-hero-console { width: 100%; max-width: 100%; margin-top: 34px; }
+  .page-hero-aside > p { font-size: 14px; }
+
+  .character-hero { min-height: 930px; padding: 92px 14px 80px; }
+  .character-hero-inner { width: 100%; grid-template-columns: 1fr; gap: 17px; }
+  .neural-slot { grid-column: 1; grid-row: 1; width: min(100%,420px); height: 480px; transform: none; }
+  .hero-identity-left { grid-column: 1; grid-row: 2; width: 100%; }
+  .hero-identity-right { grid-column: 1; grid-row: 3; width: 100%; margin-top: 7px; text-align: left; }
+  .hero-identity h1, .hero-identity h2 { font-size: clamp(35px,11vw,44px); line-height: .92; }
+  .hero-identity > span { margin-top: 12px; }
+  .hero-socials { bottom: 20px; left: 14px; }
+  .hero-availability { right: 14px; bottom: 25px; max-width: 175px; }
+
+  .career-story { padding: 88px 14px; }
+  .career-story-grid { width: 100%; gap: 45px; }
+  .career-story-intro h2 { font-size: clamp(36px,10vw,43px); line-height: 1.02; }
+  .career-story-intro > p:not(.overline) { font-size: 14px; }
+  .story-facts { gap: 5px; }
+  .story-progress { width: 100%; }
+  .career-chapter { width: 100%; padding: 65px 0; }
+  .career-chapter h3 { font-size: clamp(31px,8.5vw,38px); line-height: 1.08; }
+  .career-chapter > p:not(.eyebrow) { font-size: 14px; }
+
+  .section, .home-projects, .services, .process { padding-top: 88px; padding-bottom: 88px; }
+  .section-heading h2, .section-header h2, .expertise-intro h2, .about-copy h2, .work-sidebar h2, .education-card h2, .process-heading h2 { font-size: clamp(33px,9vw,39px); line-height: 1.03; }
+  .section-header > p { font-size: 14px; }
+
+  .work-summary, .metrics { width: calc(100% - 28px); }
+  .work-layout { width: calc(100% - 28px); gap: 55px; }
+  .experience-head h3 { font-size: 28px; }
+  .impact-list li { width: 100%; grid-template-columns: 24px minmax(0,1fr); }
+  .impact-list p { min-width: 0; font-size: 13px; }
+  .credential-grid { width: 100%; }
+  .credentials li { grid-template-columns: 28px minmax(0,1fr) 24px; }
+
+  .project-grid, .featured-grid, .case-list, .repo-grid { width: 100%; }
+  .case-study, .case-study .case-visual, .project-art { max-width: 100%; }
+  .case-copy h3 { font-size: clamp(30px,8.5vw,36px); line-height: 1.04; }
+  .case-copy > p:not(.eyebrow) { font-size: 14px; }
+  .project-info { min-width: 0; }
+  .project-info > div { min-width: 0; }
+  .inline-cta { gap: 20px; font-size: 16px; }
+
+  .skills-page-hero { width: calc(100% - 28px); }
+  .skills-hero-console { overflow: hidden; }
+  .skills-console-icons { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .skill-marquee { width: 100vw; max-width: 100vw; margin-right: 0; margin-left: 0; overflow: hidden; transform: none; contain: paint; }
+  .skill-marquee .marquee-track { max-width: none; }
+  .skill-catalog-section { width: calc(100% - 28px); }
+  .skill-controls { width: 100%; }
+  .skill-filters { width: 100%; max-width: 100%; }
+  .skill-inspector { width: 100%; min-width: 0; }
+  .skill-inspector p { overflow-wrap: anywhere; }
+  .skill-catalog { width: 100%; }
+  .skill-domain, .skill-domain-featured { width: 100%; min-height: auto; padding: 20px; }
+  .skill-domain-copy { margin-top: 42px; }
+  .skill-domain-copy h3 { font-size: clamp(27px,8vw,33px); }
+  .skill-pills { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .skill-pills li { min-width: 0; padding: 8px; }
+  .skill-pills li span { min-width: 0; overflow-wrap: anywhere; }
+  .skill-use { align-items: flex-start; flex-direction: column; }
+  .skill-use strong { max-width: 100%; text-align: left; }
+  .skill-workflow-grid, .learning-strip { width: 100%; }
+  .build-pipeline li { grid-template-columns: 38px minmax(0,1fr); }
+  .evidence-grid { width: 100%; }
+
+  .tech-bento { width: 100%; }
+  .tech-card { max-width: 100%; }
+  .tech-core-visual { max-width: 88vw; }
+  .contact-inner h2 { font-size: clamp(36px,10vw,45px); }
+  .site-footer { width: calc(100% - 28px); }
+}
+
+@media (max-width: 420px) {
+  .page-hero h1, .hero-copy h1 { font-size: clamp(34px,10.2vw,40px); }
+  .character-hero { min-height: 890px; }
+  .neural-slot { width: 100%; height: 445px; }
+  .neural-readout { min-width: 72px; padding: 6px; }
+  .neural-status { bottom: 23px; font-size: 5px; }
+  .hero-identity h1, .hero-identity h2 { font-size: 34px; }
+  .career-story-intro h2 { font-size: 35px; }
+  .career-chapter h3 { font-size: 31px; }
+  .section-heading h2, .section-header h2, .expertise-intro h2, .about-copy h2, .work-sidebar h2, .process-heading h2 { font-size: 33px; }
+  .case-copy h3 { font-size: 30px; }
+  .phone-device { max-width: 100%; }
+  .skill-pills { gap: 7px; }
+  .skill-pills iconify-icon { font-size: 17px; }
+  .skill-pills li { min-height: 54px; font-size: 6px; }
+}
+
+@media (max-width: 360px) {
+  .shell { width: calc(100% - 22px); }
+  .page-hero h1, .hero-copy h1 { font-size: 32px; }
+  .neural-slot { height: 420px; }
+  .hero-identity h1, .hero-identity h2 { font-size: 31px; }
+  .hero-availability { display: none; }
+  .skill-pills { grid-template-columns: 1fr; }
+  .skills-console-icons { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
 @media (hover: none), (pointer: coarse) { .cursor-glow { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
