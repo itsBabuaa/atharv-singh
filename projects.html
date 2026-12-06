@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090b" />
+    <meta name="description" content="AI, machine learning, voice, RAG, and backend projects by Atharv Singh." />
+    <meta property="og:title" content="Projects · Atharv Singh" />
+    <meta property="og:description" content="Voice AI, document intelligence, deep learning, and practical AI projects." />
+    <meta property="og:type" content="website" />
+    <title>Projects · Atharv Singh</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="projects">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="Atharv Singh, home"><span class="brand-dot"></span><span>ATHARV.AI</span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="work.html">Work</a><a href="projects.html" aria-current="page">Projects</a><a href="skills.html">Skills</a></nav>
+      <div class="header-actions"><a class="text-link resume-link" href="assets/Atharv_Singh_Resume.pdf" download>Résumé <span>↓</span></a><a class="icon-link" href="mailto:atharvsingh.edu@gmail.com" aria-label="Email Atharv">↗</a></div>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-button><span class="sr-only">Open menu</span><i></i><i></i></button>
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" data-mobile-menu><a href="index.html">Home <span>01</span></a><a href="work.html">Work <span>02</span></a><a href="projects.html" aria-current="page">Projects <span>03</span></a><a href="skills.html">Skills <span>04</span></a><a href="assets/Atharv_Singh_Resume.pdf" download>Download résumé <span>↓</span></a></nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero projects-hero shell">
+        <div class="page-hero-copy reveal">
+          <p class="overline">Projects / selected experiments</p>
+          <h1>Agents, models, and tools built to <em>solve real problems.</em></h1>
+        </div>
+        <div class="page-hero-aside reveal" data-delay="100">
+          <p>My projects explore practical AI: low-latency conversations, grounded answers, explainable predictions, and workflows that save people time.</p>
+          <a class="button button-secondary" href="https://github.com/itsBabuaa?tab=repositories" target="_blank" rel="noreferrer">All GitHub repos <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="section shell" id="featured-projects">
+        <header class="section-header reveal"><div><p class="overline">Featured / deep dives</p><h2>Three systems, end to end.</h2></div><p>Each project combines model behavior, backend engineering, retrieval, and a usable interface.</p></header>
+
+        <div class="case-list">
+          <article class="case-study reveal" id="voice-agent">
+            <div class="case-visual case-voice" data-tilt>
+              <div class="case-index">01 / VOICE AGENT</div>
+              <div class="project-demo voice-demo phone-demo" data-demo aria-label="Animated AI customer support phone call">
+                <div class="demo-top"><span><i></i> LiveKit secure call</span><b>CONNECTED</b></div>
+                <div class="phone-demo-stage">
+                  <div class="phone-device">
+                    <div class="phone-status"><span>9:41</span><b>◔ ᯤ</b></div>
+                    <div class="phone-caller"><i>AI</i><strong>Nova Support</strong><small>AI customer care</small><time>00:08</time></div>
+                    <div class="phone-scenes">
+                      <div class="demo-scene phone-scene phone-scene-one"><small>LISTENING</small><div class="phone-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>“Where is order NLT-10001?”</p></div>
+                      <div class="demo-scene phone-scene phone-scene-two"><small>CHECKING YOUR ORDER</small><div class="phone-loader"><i></i></div><p>Securely looking up NLT-10001</p></div>
+                      <div class="demo-scene phone-scene phone-scene-three"><small>SPEAKING · 842 MS TTFA</small><div class="phone-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Your order is in transit and arrives tomorrow.</p></div>
+                    </div>
+                    <div class="phone-controls" aria-hidden="true"><span>⌁<small>mute</small></span><span>◖<small>speaker</small></span><span class="phone-end">×<small>end</small></span></div>
+                    <div class="phone-home-bar"></div>
+                  </div>
+                  <div class="call-tool-popover"><small>LIVE TOOL</small><strong>check_order</strong><span>NLT-10001</span><b>✓ grounded</b></div>
+                </div>
+              </div>
+            </div>
+            <div class="case-copy">
+              <p class="eyebrow">Autonomous support agent</p><h3>Customer Support Voice AI</h3>
+              <p>A real-time LiveKit agent using Deepgram, LLaMA 3.1 8B, and ElevenLabs. It combines hybrid FAISS/BM25 retrieval with reciprocal rank fusion and seven tools for search, orders, and escalation.</p>
+              <div class="case-results"><span><b>500–1,200 ms</b> time to first audio</span><span><b>~$0.02</b> per three-minute call</span></div>
+              <ul class="tag-list"><li>Python</li><li>LiveKit</li><li>Groq</li><li>Deepgram</li><li>ElevenLabs</li></ul>
+              <a class="text-arrow" href="https://github.com/itsBabuaa/Customer-Support-VC-Agent" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="case-study case-reverse reveal" id="echoshield">
+            <div class="case-visual case-echo" data-tilt>
+              <div class="case-index">02 / AUDIO FORENSICS</div>
+              <div class="project-demo echo-demo" data-demo aria-label="Animated EchoShield recording and analysis workflow">
+                <div class="demo-top"><span><i></i> EchoShield detector</span><b>BI-LSTM</b></div>
+                <div class="demo-screen">
+                  <div class="demo-scene echo-scene echo-scene-one">
+                    <p class="echo-step"><span>01</span> Record audio</p>
+                    <div class="recording-orb"><i></i><b>00:04</b></div>
+                    <div class="echo-live-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    <small>Browser recording · WebM → WAV</small>
+                  </div>
+                  <div class="demo-scene echo-scene echo-scene-two">
+                    <p class="echo-step"><span>02</span> Analyze signal</p>
+                    <div class="analysis-pipeline"><span><b>16 kHz</b>resample</span><i>→</i><span><b>40 × 300</b>MFCC</span><i>→</i><span><b>BI-LSTM</b>classify</span></div>
+                    <div class="feature-map" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    <small>Extracting spectral and forensic metrics…</small>
+                  </div>
+                  <div class="demo-scene echo-scene echo-scene-three">
+                    <p class="echo-step"><span>03</span> Forensic report</p>
+                    <div class="echo-report">
+                      <div class="report-verdict"><small>ASSESSMENT</small><strong>FAKE</strong><span>97% confidence</span></div>
+                      <dl><div><dt>Duration</dt><dd>3.52s</dd></div><div><dt>RMS level</dt><dd>−12.3 dB</dd></div><div><dt>Spectral centroid</dt><dd>2,156 Hz</dd></div></dl>
+                    </div>
+                    <div class="report-ready">✓ Transcript and PDF report ready</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="case-copy">
+              <p class="eyebrow">Deepfake detection</p><h3>EchoShield</h3>
+              <p>A Flask application that classifies uploaded or recorded audio with a BiLSTM trained on MFCC features. It returns a confidence score, transcription, and a Groq-powered explanation in plain language.</p>
+              <div class="case-results"><span><b>93.8%</b> detection accuracy</span><span><b>~50%</b> faster decisions</span></div>
+              <ul class="tag-list"><li>TensorFlow</li><li>Keras</li><li>BiLSTM</li><li>Librosa</li><li>Flask</li></ul>
+              <a class="text-arrow" href="https://github.com/itsBabuaa/EchoShield" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="case-study reveal" id="document-qa">
+            <div class="case-visual case-doc" data-tilt>
+              <div class="case-index">03 / CONVERSATIONAL RAG</div>
+              <div class="project-demo doc-demo" data-demo aria-label="Animated document question answering workflow">
+                <div class="demo-top"><span><i></i> Q&amp;A With Doc</span><b>SESSION_01</b></div>
+                <div class="demo-screen">
+                  <div class="demo-scene doc-scene doc-scene-one">
+                    <p class="doc-step"><span>01</span> Build knowledge index</p>
+                    <div class="uploaded-pdf"><i>PDF</i><div><strong>annual-report.pdf</strong><small>42 pages · upload complete</small></div><b>✓</b></div>
+                    <div class="doc-pipeline"><span>PyPDFLoader</span><i>→</i><span>MiniLM embeddings</span><i>→</i><span>FAISS</span></div>
+                  </div>
+                  <div class="demo-scene doc-scene doc-scene-two">
+                    <p class="doc-step"><span>02</span> Ask with context</p>
+                    <div class="chat-question"><small>You</small><p>What changed in operating revenue?</p></div>
+                    <div class="history-rewrite"><span>History-aware query</span><code>operating revenue change in annual report</code></div>
+                    <div class="retrieval-status"><i></i> Retrieving relevant passages…</div>
+                  </div>
+                  <div class="demo-scene doc-scene doc-scene-three">
+                    <p class="doc-step"><span>03</span> Grounded response</p>
+                    <div class="chat-answer"><small>Assistant</small><p>Operating revenue increased 18%, led by stronger service income and higher recurring contracts.</p><div><span>Page 12</span><span>Page 18</span><span>Page 31</span></div></div>
+                    <div class="answer-meta"><span>4 passages retrieved</span><b>Groq · Llama 3.1 8B</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="case-copy">
+              <p class="eyebrow">Document intelligence</p><h3>Document Q&amp;A Chatbot</h3>
+              <p>A conversational document application with FAISS and history-aware retrieval. Session-aware context management keeps multi-turn discussions coherent while reducing response latency.</p>
+              <div class="case-results"><span><b>92%</b> answer accuracy</span><span><b>30%</b> lower latency</span></div>
+              <ul class="tag-list"><li>LangChain</li><li>FAISS</li><li>Hugging Face</li><li>Groq</li><li>Streamlit</li></ul>
+              <div class="case-links"><a class="text-arrow" href="https://doc-qna-chatbot-yb.streamlit.app/" target="_blank" rel="noreferrer">Live app <span>↗</span></a><a class="text-arrow" href="https://github.com/itsBabuaa/Doc-QnA-Chatbot" target="_blank" rel="noreferrer">Repository <span>↗</span></a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section more-projects-section">
+        <div class="shell">
+          <header class="section-header reveal"><div><p class="overline">More from GitHub</p><h2>Always experimenting.</h2></div><p>Additional projects across automation, translation, crawling, analytics, and applied machine learning.</p></header>
+          <div class="repo-grid">
+            <article class="repo-card reveal"><div class="repo-top"><span>PY / 04</span><b>⌁</b></div><h3>Generic Web Crawler</h3><p>A web application that turns website crawling into a guided, chatbot-driven workflow.</p><ul class="tag-list"><li>Python</li><li>Agents</li><li>Web crawling</li></ul><a href="https://github.com/itsBabuaa/Generic-Web-Crawler" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
+            <article class="repo-card reveal" data-delay="50"><div class="repo-top"><span>PY / 05</span><b>◎</b></div><h3>Job Outreach</h3><p>A daily pipeline that collects entry-level roles, matches them to subscriber skills, and sends personalized email digests.</p><ul class="tag-list"><li>Automation</li><li>Matching</li><li>Email</li></ul><a href="https://github.com/itsBabuaa/job-outreach" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
+            <article class="repo-card reveal" data-delay="100"><div class="repo-top"><span>PY / 06</span><b>文</b></div><h3>This to That</h3><p>A mixed-language translator that changes only foreign-language segments while preserving everything else.</p><ul class="tag-list"><li>OpenAI</li><li>Translation</li><li>Streamlit</li></ul><div class="repo-links"><a href="https://this-to-that.streamlit.app/" target="_blank" rel="noreferrer">Live ↗</a><a href="https://github.com/itsBabuaa/This-to-That" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
+            <article class="repo-card reveal"><div class="repo-top"><span>PY / 07</span><b>ϟ</b></div><h3>Energy Analytics Dashboard</h3><p>Interactive analysis of generation, demand, coal usage, and waste data with forecasting and heatmaps.</p><ul class="tag-list"><li>Streamlit</li><li>Analytics</li><li>Forecasting</li></ul><a href="https://github.com/itsBabuaa/Energy-Data-Analysis-and-Visualization-NTPC-Tanda" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
+            <article class="repo-card reveal" data-delay="50"><div class="repo-top"><span>PY / 08</span><b>Σ</b></div><h3>AI Text Summarizer</h3><p>Summaries for articles, web pages, and YouTube transcripts in concise or structured formats.</p><ul class="tag-list"><li>NLP</li><li>LLM</li><li>Streamlit</li></ul><div class="repo-links"><a href="https://text-summarizer-yb.streamlit.app/" target="_blank" rel="noreferrer">Live ↗</a><a href="https://github.com/itsBabuaa/Text-Summarizer" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
+            <article class="repo-card repo-card-link reveal" data-delay="100"><a href="https://github.com/itsBabuaa?tab=repositories" target="_blank" rel="noreferrer"><span>35+ public repositories</span><h3>Browse the full archive.</h3><b>↗</b></a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell skills-section">
+        <header class="section-header reveal"><div><p class="overline">Technical toolkit</p><h2>Skills by layer.</h2></div><p>The tools I use to move from an idea to a working, measurable system.</p></header>
+        <div class="skill-grid">
+          <article class="skill-group reveal"><span>01</span><h3>AI &amp; orchestration</h3><p>Generative AI, LLMs, AI agents, multi-agent systems, prompt engineering, LangChain, LangGraph.</p></article>
+          <article class="skill-group reveal" data-delay="40"><span>02</span><h3>ML &amp; retrieval</h3><p>spaCy, TensorFlow, Scikit-learn, Hugging Face, FAISS, BM25, RRF, NLP, OCR.</p></article>
+          <article class="skill-group reveal" data-delay="80"><span>03</span><h3>Backend &amp; APIs</h3><p>Python, FastAPI, Flask, Pydantic, REST APIs, webhooks, async processing, SQL.</p></article>
+          <article class="skill-group reveal" data-delay="120"><span>04</span><h3>Cloud &amp; real time</h3><p>AWS Bedrock, SageMaker, EC2, S3, DynamoDB, Fargate, Vertex AI, LiveKit, Docker.</p></article>
+        </div>
+        <a class="inline-cta reveal" href="skills.html"><span>Explore the complete technical toolkit</span><b>↗</b></a>
+      </section>
+
+      <section class="contact-section compact-contact"><div class="contact-glow" aria-hidden="true"></div><div class="shell contact-inner reveal"><p class="overline">Open to the next challenge</p><h2>Let’s build a system people can rely on.</h2><p>Reach out for AI engineering opportunities, project discussions, or a thoughtful technical conversation.</p><a class="email-link" href="mailto:atharvsingh.edu@gmail.com">atharvsingh.edu@gmail.com <span>↗</span></a></div></section>
+    </main>
+
+    <footer class="site-footer shell"><a class="brand" href="index.html"><span class="brand-dot"></span><span>ATHARV.AI</span></a><div><a href="https://www.linkedin.com/in/AtharvSingh08" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/itsBabuaa" target="_blank" rel="noreferrer">GitHub ↗</a><a href="mailto:atharvsingh.edu@gmail.com">Email ↗</a></div><p>© <span data-year></span> Atharv Singh</p></footer>
+  </body>
+</html>
