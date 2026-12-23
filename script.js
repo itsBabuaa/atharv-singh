@@ -89,19 +89,19 @@ if (glow && !reducedMotion.matches && window.matchMedia("(pointer: fine)").match
 }
 
 const supportsPointerEffects = !reducedMotion.matches && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-const neuralNetwork = document.querySelector("[data-neural]");
+const abstractForm = document.querySelector("[data-abstract]");
 
-if (supportsPointerEffects && neuralNetwork) {
+if (supportsPointerEffects && abstractForm) {
   window.addEventListener("pointermove", (event) => {
-    const bounds = neuralNetwork.getBoundingClientRect();
+    const bounds = abstractForm.getBoundingClientRect();
     const localX = Math.max(0, Math.min(1, (event.clientX - bounds.left) / bounds.width));
     const localY = Math.max(0, Math.min(1, (event.clientY - bounds.top) / bounds.height));
     const x = localX - 0.5;
     const y = localY - 0.5;
-    neuralNetwork.style.setProperty("--neural-ry", `${x * 14}deg`);
-    neuralNetwork.style.setProperty("--neural-rx", `${-y * 10}deg`);
-    neuralNetwork.style.setProperty("--neural-x", `${localX * 100}%`);
-    neuralNetwork.style.setProperty("--neural-y", `${localY * 100}%`);
+    abstractForm.style.setProperty("--abstract-ry", `${x * 12}deg`);
+    abstractForm.style.setProperty("--abstract-rx", `${-y * 8}deg`);
+    abstractForm.style.setProperty("--abstract-x", `${localX * 100}%`);
+    abstractForm.style.setProperty("--abstract-y", `${localY * 100}%`);
   }, { passive: true });
 }
 
